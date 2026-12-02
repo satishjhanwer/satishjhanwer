@@ -19,8 +19,8 @@
                             <div class="category column">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="50" height="50" class="gauge all">
                                     <circle class="gauge-base" r="53" cx="60" cy="60"/>
-                                    <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="130.43666747396466 329"/>
-                                    <text x="60" y="50" dominant-baseline="central">1637</text>
+                                    <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="130.51634778396706 329"/>
+                                    <text x="60" y="50" dominant-baseline="central">1638</text>
                                     <text x="60" y="80" dominant-baseline="central" class="secondary">/4129</text>
                                 </svg>
                                 <span class="title">All</span>
@@ -28,18 +28,18 @@
                             <div class="category column">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="50" height="50" class="gauge easy">
                                     <circle class="gauge-base" r="53" cx="60" cy="60"/>
-                                    <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="253.38712972420836 329"/>
-                                    <text x="60" y="50" dominant-baseline="central">754</text>
-                                    <text x="60" y="80" dominant-baseline="central" class="secondary">/979</text>
+                                    <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="253.30981595092024 329"/>
+                                    <text x="60" y="50" dominant-baseline="central">753</text>
+                                    <text x="60" y="80" dominant-baseline="central" class="secondary">/978</text>
                                 </svg>
                                 <span class="title">Easy</span>
                             </div>
                             <div class="category column">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="50" height="50" class="gauge medium">
                                     <circle class="gauge-base" r="53" cx="60" cy="60"/>
-                                    <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="99.43314763231197 329"/>
-                                    <text x="60" y="50" dominant-baseline="central">651</text>
-                                    <text x="60" y="80" dominant-baseline="central" class="secondary">/2154</text>
+                                    <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="99.692343387471 329"/>
+                                    <text x="60" y="50" dominant-baseline="central">653</text>
+                                    <text x="60" y="80" dominant-baseline="central" class="secondary">/2155</text>
                                 </svg>
                                 <span class="title">Medium</span>
                             </div>
